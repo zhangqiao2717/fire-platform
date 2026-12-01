@@ -22040,5 +22040,55 @@
     ]
   },
   "_facility_inspections_updated": "2026-11-30T08:09:55.165Z",
-  "_fire_inspections_updated": "2026-11-30T08:09:58.106Z"
+  "_fire_inspections_updated": "2026-11-30T08:09:58.106Z",
+  "maintenance_dispatches": [
+    {
+      "id": "maintenance_2026_12",
+      "year": 2026,
+      "month": 12,
+      "month_label": "2026年12月",
+      "tasks": [
+        {
+          "id": "reczz28gDYlIP7FO",
+          "month": "12月",
+          "project": "电伴热管道电系统确认，检查，清扫、清洁；模块箱清扫、清洁，无异物，防火封堵正常",
+          "content": "清扫、清洁、维护",
+          "frequency": "—",
+          "system": "—"
+        },
+        {
+          "id": "reczz28gDZ2r9GXO",
+          "month": "12月",
+          "project": "对备用电源进行1-2次充放电试验",
+          "content": "维护",
+          "frequency": "—",
+          "system": "—"
+        },
+        {
+          "id": "reczz28gDZ8bHNBI",
+          "month": "12月",
+          "project": "检查稳压泵控制柜和消防水泵控制柜内电器元件有无松动、烧损现象，及时紧固或更换",
+          "content": "检查、更换",
+          "frequency": "—",
+          "system": "—"
+        },
+        {
+          "id": "reczz28gDZE3eXSq",
+          "month": "12月",
+          "project": "对消防管网主要阀门进行一次开启和关闭操作",
+          "content": "操作",
+          "frequency": "—",
+          "system": "—"
+        }
+      ],
+      "task_count": 4,
+      "dispatch_time": "2026/12/1 23:39:17",
+      "receivers": [
+        "孙伟",
+        "牛超"
+      ],
+      "accepted_by": [],
+      "accepted_at": ""
+    }
+  ]
 }
