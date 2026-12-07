@@ -917,7 +917,7 @@
       "source": "feishu"
     }
   ],
-  "_updated": "2026-12-06T07:25:31.652Z",
+  "_updated": "2026-12-07T07:59:42.566Z",
   "_source": "local_scrape",
   "tianze_last_check": "2026/11/23 08:00:15",
   "tianze_new_count": 0,
@@ -15623,9 +15623,9 @@
   ],
   "_maintain_plan_updated": "2026-11-23T00:01:01.546Z",
   "facilityInspections": {
-    "updatedAt": "2026/12/6 15:25:29",
+    "updatedAt": "2026/12/7 15:59:40",
     "month": "2026-12",
-    "totalOk": 4502,
+    "totalOk": 4544,
     "totalNg": 335,
     "areas": [
       {
@@ -16206,12 +16206,19 @@
             "ng": 0,
             "ngSystems": [],
             "problems": []
+          },
+          {
+            "date": "2026/12/7",
+            "ok": 11,
+            "ng": 0,
+            "ngSystems": [],
+            "problems": []
           }
         ],
-        "ok": 517,
+        "ok": 528,
         "ng": 0,
         "ngItems": [],
-        "lastDate": "2026/12/5"
+        "lastDate": "2026/12/7"
       },
       {
         "area": "冲压",
@@ -16868,12 +16875,19 @@
             "ng": 0,
             "ngSystems": [],
             "problems": []
+          },
+          {
+            "date": "2026/12/7",
+            "ok": 9,
+            "ng": 0,
+            "ngSystems": [],
+            "problems": []
           }
         ],
-        "ok": 414,
+        "ok": 423,
         "ng": 0,
         "ngItems": [],
-        "lastDate": "2026/12/5"
+        "lastDate": "2026/12/7"
       },
       {
         "area": "总装",
@@ -17469,12 +17483,19 @@
             "ng": 0,
             "ngSystems": [],
             "problems": []
+          },
+          {
+            "date": "2026/12/7",
+            "ok": 10,
+            "ng": 0,
+            "ngSystems": [],
+            "problems": []
           }
         ],
-        "ok": 370,
+        "ok": 380,
         "ng": 0,
         "ngItems": [],
-        "lastDate": "2026/12/5"
+        "lastDate": "2026/12/7"
       },
       {
         "area": "涂装",
@@ -17951,12 +17972,19 @@
             "ng": 0,
             "ngSystems": [],
             "problems": []
+          },
+          {
+            "date": "2026/12/7",
+            "ok": 6,
+            "ng": 0,
+            "ngSystems": [],
+            "problems": []
           }
         ],
-        "ok": 234,
+        "ok": 240,
         "ng": 0,
         "ngItems": [],
-        "lastDate": "2026/12/5"
+        "lastDate": "2026/12/7"
       },
       {
         "area": "综合站房",
@@ -18282,12 +18310,19 @@
             "ng": 0,
             "ngSystems": [],
             "problems": []
+          },
+          {
+            "date": "2026/12/7",
+            "ok": 6,
+            "ng": 0,
+            "ngSystems": [],
+            "problems": []
           }
         ],
-        "ok": 276,
+        "ok": 282,
         "ng": 0,
         "ngItems": [],
-        "lastDate": "2026/12/5"
+        "lastDate": "2026/12/7"
       },
       {
         "area": "污水站",
@@ -22456,7 +22491,7 @@
     ]
   },
   "fireInspections": {
-    "updatedAt": "2026/12/6 15:25:31",
+    "updatedAt": "2026/12/7 15:59:42",
     "currentMonth": "2026-12",
     "totalRecords": 7,
     "totalOk": 69,
@@ -22795,8 +22830,8 @@
       }
     ]
   },
-  "_facility_inspections_updated": "2026-12-06T07:25:29.600Z",
-  "_fire_inspections_updated": "2026-12-06T07:25:31.652Z",
+  "_facility_inspections_updated": "2026-12-07T07:59:40.216Z",
+  "_fire_inspections_updated": "2026-12-07T07:59:42.566Z",
   "maintenance_dispatches": [
     {
       "id": "maintenance_2026_12",
