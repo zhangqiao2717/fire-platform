@@ -917,7 +917,7 @@
       "source": "feishu"
     }
   ],
-  "_updated": "2026-12-14T13:57:20.585Z",
+  "_updated": "2026-12-15T19:29:52.960Z",
   "_source": "local_scrape",
   "tianze_last_check": "2026/11/23 08:00:15",
   "tianze_new_count": 0,
@@ -15623,9 +15623,9 @@
   ],
   "_maintain_plan_updated": "2026-11-23T00:01:01.546Z",
   "facilityInspections": {
-    "updatedAt": "2026/12/14 21:57:19",
+    "updatedAt": "2026/12/16 03:29:51",
     "month": "2026-12",
-    "totalOk": 4778,
+    "totalOk": 4788,
     "totalNg": 362,
     "areas": [
       {
@@ -17581,12 +17581,19 @@
             "ng": 0,
             "ngSystems": [],
             "problems": []
+          },
+          {
+            "date": "2026/12/15",
+            "ok": 10,
+            "ng": 0,
+            "ngSystems": [],
+            "problems": []
           }
         ],
-        "ok": 400,
+        "ok": 410,
         "ng": 0,
         "ngItems": [],
-        "lastDate": "2026/12/11"
+        "lastDate": "2026/12/15"
       },
       {
         "area": "涂装",
@@ -22899,7 +22906,7 @@
     ]
   },
   "fireInspections": {
-    "updatedAt": "2026/12/14 21:57:20",
+    "updatedAt": "2026/12/16 03:29:52",
     "currentMonth": "2026-12",
     "totalRecords": 7,
     "totalOk": 69,
@@ -23238,8 +23245,8 @@
       }
     ]
   },
-  "_facility_inspections_updated": "2026-12-14T13:57:19.025Z",
-  "_fire_inspections_updated": "2026-12-14T13:57:20.585Z",
+  "_facility_inspections_updated": "2026-12-15T19:29:51.369Z",
+  "_fire_inspections_updated": "2026-12-15T19:29:52.960Z",
   "maintenance_dispatches": [
     {
       "id": "maintenance_2026_12",
