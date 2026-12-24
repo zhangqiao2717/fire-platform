@@ -917,7 +917,7 @@
       "source": "feishu"
     }
   ],
-  "_updated": "2026-12-23T05:54:46.141Z",
+  "_updated": "2026-12-24T05:58:12.746Z",
   "_source": "local_scrape",
   "tianze_last_check": "2026/11/23 08:00:15",
   "tianze_new_count": 0,
@@ -15623,7 +15623,7 @@
   ],
   "_maintain_plan_updated": "2026-11-23T00:01:01.546Z",
   "facilityInspections": {
-    "updatedAt": "2026/12/23 13:54:43",
+    "updatedAt": "2026/12/24 13:58:10",
     "month": "2026-12",
     "totalOk": 5212,
     "totalNg": 415,
@@ -23681,7 +23681,7 @@
     ]
   },
   "fireInspections": {
-    "updatedAt": "2026/12/23 13:54:46",
+    "updatedAt": "2026/12/24 13:58:12",
     "currentMonth": "2026-12",
     "totalRecords": 7,
     "totalOk": 69,
@@ -24020,8 +24020,8 @@
       }
     ]
   },
-  "_facility_inspections_updated": "2026-12-23T05:54:43.641Z",
-  "_fire_inspections_updated": "2026-12-23T05:54:46.141Z",
+  "_facility_inspections_updated": "2026-12-24T05:58:10.881Z",
+  "_fire_inspections_updated": "2026-12-24T05:58:12.746Z",
   "maintenance_dispatches": [
     {
       "id": "maintenance_2026_12",
