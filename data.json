@@ -917,7 +917,7 @@
       "source": "feishu"
     }
   ],
-  "_updated": "2026-12-24T05:58:12.746Z",
+  "_updated": "2026-12-25T05:53:58.365Z",
   "_source": "local_scrape",
   "tianze_last_check": "2026/11/23 08:00:15",
   "tianze_new_count": 0,
@@ -15623,10 +15623,10 @@
   ],
   "_maintain_plan_updated": "2026-11-23T00:01:01.546Z",
   "facilityInspections": {
-    "updatedAt": "2026/12/24 13:58:10",
+    "updatedAt": "2026/12/25 13:53:56",
     "month": "2026-12",
-    "totalOk": 5212,
-    "totalNg": 415,
+    "totalOk": 5275,
+    "totalNg": 420,
     "areas": [
       {
         "area": "消控室",
@@ -16304,12 +16304,19 @@
             "ng": 0,
             "ngSystems": [],
             "problems": []
+          },
+          {
+            "date": "2026/12/25",
+            "ok": 11,
+            "ng": 0,
+            "ngSystems": [],
+            "problems": []
           }
         ],
-        "ok": 605,
+        "ok": 616,
         "ng": 0,
         "ngItems": [],
-        "lastDate": "2026/12/22"
+        "lastDate": "2026/12/25"
       },
       {
         "area": "冲压",
@@ -16677,12 +16684,19 @@
             "ng": 0,
             "ngSystems": [],
             "problems": []
+          },
+          {
+            "date": "2026/12/25",
+            "ok": 9,
+            "ng": 0,
+            "ngSystems": [],
+            "problems": []
           }
         ],
-        "ok": 463,
+        "ok": 472,
         "ng": 0,
         "ngItems": [],
-        "lastDate": "2026/12/22"
+        "lastDate": "2026/12/25"
       },
       {
         "area": "焊装",
@@ -17057,12 +17071,19 @@
             "ng": 0,
             "ngSystems": [],
             "problems": []
+          },
+          {
+            "date": "2026/12/25",
+            "ok": 9,
+            "ng": 0,
+            "ngSystems": [],
+            "problems": []
           }
         ],
-        "ok": 477,
+        "ok": 486,
         "ng": 0,
         "ngItems": [],
-        "lastDate": "2026/12/22"
+        "lastDate": "2026/12/25"
       },
       {
         "area": "总装",
@@ -17427,9 +17448,16 @@
             "ng": 0,
             "ngSystems": [],
             "problems": []
+          },
+          {
+            "date": "2026/12/25",
+            "ok": 9,
+            "ng": 0,
+            "ngSystems": [],
+            "problems": []
           }
         ],
-        "ok": 458,
+        "ok": 467,
         "ng": 1,
         "ngItems": [
           {
@@ -17437,7 +17465,7 @@
             "system": "火灾自动报警系统"
           }
         ],
-        "lastDate": "2026/12/22"
+        "lastDate": "2026/12/25"
       },
       {
         "area": "餐厅",
@@ -18336,12 +18364,19 @@
             "ng": 0,
             "ngSystems": [],
             "problems": []
+          },
+          {
+            "date": "2026/12/25",
+            "ok": 6,
+            "ng": 0,
+            "ngSystems": [],
+            "problems": []
           }
         ],
-        "ok": 282,
+        "ok": 288,
         "ng": 0,
         "ngItems": [],
-        "lastDate": "2026/12/22"
+        "lastDate": "2026/12/25"
       },
       {
         "area": "综合站房",
@@ -18716,12 +18751,19 @@
             "ng": 0,
             "ngSystems": [],
             "problems": []
+          },
+          {
+            "date": "2026/12/25",
+            "ok": 6,
+            "ng": 0,
+            "ngSystems": [],
+            "problems": []
           }
         ],
-        "ok": 318,
+        "ok": 324,
         "ng": 0,
         "ngItems": [],
-        "lastDate": "2026/12/22"
+        "lastDate": "2026/12/25"
       },
       {
         "area": "污水站",
@@ -19393,10 +19435,25 @@
               "无",
               "无"
             ]
+          },
+          {
+            "date": "2026/12/25",
+            "ok": 3,
+            "ng": 4,
+            "ngSystems": [
+              "应急广播系统",
+              "消防专用电话",
+              "消防供配电设施",
+              "火灾自动报警系统"
+            ],
+            "problems": [
+              "无",
+              "无"
+            ]
           }
         ],
-        "ok": 206,
-        "ng": 151,
+        "ok": 209,
+        "ng": 155,
         "ngItems": [
           {
             "date": "2026/9/24",
@@ -20001,9 +20058,25 @@
           {
             "date": "2026/12/22",
             "system": "火灾自动报警系统"
+          },
+          {
+            "date": "2026/12/25",
+            "system": "应急广播系统"
+          },
+          {
+            "date": "2026/12/25",
+            "system": "消防专用电话"
+          },
+          {
+            "date": "2026/12/25",
+            "system": "消防供配电设施"
+          },
+          {
+            "date": "2026/12/25",
+            "system": "火灾自动报警系统"
           }
         ],
-        "lastDate": "2026/12/22"
+        "lastDate": "2026/12/25"
       },
       {
         "area": "物流LOC",
@@ -20361,9 +20434,16 @@
             "ng": 0,
             "ngSystems": [],
             "problems": []
+          },
+          {
+            "date": "2026/12/25",
+            "ok": 8,
+            "ng": 0,
+            "ngSystems": [],
+            "problems": []
           }
         ],
-        "ok": 399,
+        "ok": 407,
         "ng": 1,
         "ngItems": [
           {
@@ -20371,7 +20451,7 @@
             "system": "防烟排烟系统"
           }
         ],
-        "lastDate": "2026/12/22"
+        "lastDate": "2026/12/25"
       },
       {
         "area": "1号仓库",
@@ -22451,10 +22531,21 @@
             "problems": [
               "无"
             ]
+          },
+          {
+            "date": "2026/12/25",
+            "ok": 2,
+            "ng": 1,
+            "ngSystems": [
+              "消防供配电设施"
+            ],
+            "problems": [
+              "无"
+            ]
           }
         ],
-        "ok": 98,
-        "ng": 25,
+        "ok": 100,
+        "ng": 26,
         "ngItems": [
           {
             "date": "2026/9/24",
@@ -22555,9 +22646,13 @@
           {
             "date": "2026/12/21",
             "system": "消防供配电设施"
+          },
+          {
+            "date": "2026/12/25",
+            "system": "消防供配电设施"
           }
         ],
-        "lastDate": "2026/12/21"
+        "lastDate": "2026/12/25"
       },
       {
         "area": "交检",
@@ -23681,7 +23776,7 @@
     ]
   },
   "fireInspections": {
-    "updatedAt": "2026/12/24 13:58:12",
+    "updatedAt": "2026/12/25 13:53:58",
     "currentMonth": "2026-12",
     "totalRecords": 7,
     "totalOk": 69,
@@ -24020,8 +24115,8 @@
       }
     ]
   },
-  "_facility_inspections_updated": "2026-12-24T05:58:10.881Z",
-  "_fire_inspections_updated": "2026-12-24T05:58:12.746Z",
+  "_facility_inspections_updated": "2026-12-25T05:53:56.120Z",
+  "_fire_inspections_updated": "2026-12-25T05:53:58.365Z",
   "maintenance_dispatches": [
     {
       "id": "maintenance_2026_12",
