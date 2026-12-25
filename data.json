@@ -24071,5 +24071,15 @@
       "accepted_by": [],
       "accepted_at": ""
     }
+  ],
+  "maintenance_reminders": [
+    {
+      "id": "maintenance_reminder_2026_12",
+      "year": 2026,
+      "month": 12,
+      "sent_at": "2026/12/25 13:36:00",
+      "completed_count": 0,
+      "total_count": 4
+    }
   ]
 }
