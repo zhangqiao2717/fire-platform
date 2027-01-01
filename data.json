@@ -24641,6 +24641,78 @@
   "_fire_inspections_updated": "2026-12-31T06:10:37.057Z",
   "maintenance_dispatches": [
     {
+      "id": "maintenance_2027_01",
+      "year": 2027,
+      "month": 1,
+      "month_label": "2027年1月",
+      "tasks": [
+        {
+          "id": "recvhvl74OzQCM",
+          "month": "1月",
+          "project": "清洁双电源自动切换装置、电缆及进出线表面灰尘和油污",
+          "content": "擦洗，除污",
+          "frequency": "—",
+          "system": "—"
+        },
+        {
+          "id": "recvhvlatD9wp4",
+          "month": "1月",
+          "project": "检查装置、支架和紧固件，存在锈蚀的应及时维护或更换",
+          "content": "维护",
+          "frequency": "—",
+          "system": "—"
+        },
+        {
+          "id": "recvhvlaQd0XiL",
+          "month": "1月",
+          "project": "对消防管网主要阀门进行一次开启和关闭操作",
+          "content": "操作",
+          "frequency": "—",
+          "system": "—"
+        },
+        {
+          "id": "recvhvlb6udA86",
+          "month": "1月",
+          "project": "更换一次储水箱内的水，储水容器内的水定期更换",
+          "content": "更换",
+          "frequency": "—",
+          "system": "—"
+        },
+        {
+          "id": "recvhvlbka2ti9",
+          "month": "1月",
+          "project": "对防火门速度过慢的防火门，及时调整调节螺丝",
+          "content": "维护",
+          "frequency": "—",
+          "system": "—"
+        },
+        {
+          "id": "recvhvlbwgoSGU",
+          "month": "1月",
+          "project": "对卷帘门传动链条链轮等装置加注润滑油一次",
+          "content": "润滑",
+          "frequency": "—",
+          "system": "—"
+        },
+        {
+          "id": "recvhvlbL8obnE",
+          "month": "1月",
+          "project": "清理防火卷帘门导轨内杂物，并加涂黄油润滑一次",
+          "content": "整理、维护",
+          "frequency": "—",
+          "system": "—"
+        }
+      ],
+      "task_count": 7,
+      "dispatch_time": "2027/1/1 14:21:33",
+      "receivers": [
+        "孙伟",
+        "牛超"
+      ],
+      "accepted_by": [],
+      "accepted_at": ""
+    },
+    {
       "id": "maintenance_2026_12",
       "year": 2026,
       "month": 12,
